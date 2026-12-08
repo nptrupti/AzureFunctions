@@ -7,6 +7,7 @@ namespace HttpTrigger.FunctionTest;
 
 public class HttpTrigger_Test
 {
+    // This is a simple HTTP trigger function that logs a message and returns a welcome response.
     private readonly ILogger<HttpTrigger_Test> _logger;
 
     public HttpTrigger_Test(ILogger<HttpTrigger_Test> logger)
